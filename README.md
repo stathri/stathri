@@ -22,3 +22,23 @@ Check out my [website](https://stathri.dev).
     <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cnodejs%2Cpostgres%2Cmongodb%2Credis%2Cdocker%2Clinux%2Cnginx%2Ccloudflare%2Cgit%2Cgithub%2Cgithubactions%2Cvscode%2Cpostman&theme=dark" alt="My technology stack">
   </picture>
 </p>
+
+## GitHub Contributions
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/stathri/stathri/output/github-contributions-dark.svg"
+    >
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/stathri/stathri/output/github-contributions.svg"
+    >
+    <img
+      src="https://raw.githubusercontent.com/stathri/stathri/output/github-contributions.svg"
+      alt="GitHub contribution calendar"
+      width="100%"
+    >
+  </picture>
+</p>
