@@ -5,28 +5,24 @@ const TOKEN = process.env.CONTRIBUTIONS_TOKEN;
 const OUTPUT_DIR = 'dist';
 
 const QUERY = `
-    query UserContributionCalendar($login: String!, $from: DateTime!, $to: DateTime!) {
-        user(login: $login) {
-            contributionsCollection(
-                from: $from
-                to: $to
-                includePrivateContributions: true
-            ) {
-                contributionCalendar {
-                    totalContributions
-                    weeks {
-                        firstDay
-                        contributionDays {
-                            date
-                            contributionCount
-                            contributionLevel
-                            weekday
-                        }
+query UserContributionCalendar($login: String!, $from: DateTime!, $to: DateTime!) {
+    user(login: $login) {
+        contributionsCollection(from: $from, to: $to) {
+            contributionCalendar {
+                totalContributions
+                weeks {
+                    firstDay
+                    contributionDays {
+                        date
+                        contributionCount
+                        contributionLevel
+                        weekday
                     }
                 }
             }
         }
     }
+}
 `;
 
 const COLORS = {
