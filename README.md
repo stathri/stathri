@@ -1,4 +1,4 @@
-<h1>Hey There! 👋</h1>
+<h1>Hey there! 👋</h1>
 
 I'm Archie, a software developer focused on backend engineering, developer tooling and infrastructure.
 

@@ -131,10 +131,10 @@ function renderCalendar(calendar, theme) {
     const step = cell + gap;
 
     const left = 38;
-    const top = 36;
+    const top = 55;
 
     const width = left + weeks.length * step + 8;
-    const height = 154;
+    const height = 174;
 
     const monthLabels = [];
     let previousMonth = '';
@@ -157,7 +157,7 @@ function renderCalendar(calendar, theme) {
     }
 
     const months = monthLabels.map(({ x, label }) =>
-        `<text x="${x}" y="15" fill="${palette.muted}" font-size="10">${label}</text>`
+        `<text x="${x}" y="39" fill="${palette.muted}" font-size="10">${label}</text>`
     ).join('');
 
     const weekdays = [
