@@ -135,31 +135,17 @@ function renderCalendar(calendar, theme) {
 			day.date.endsWith('-01')
 		);
 
-		if (index === 0) {
-			const date = new Date(`${week.firstDay}T00:00:00Z`);
+		if (!firstOfMonth) continue;
 
-			monthLabels.push({
-				x: left,
-				label: date.toLocaleString('en-GB', {
-					month: 'short',
-					timeZone: 'UTC'
-				})
-			});
+		const date = new Date(`${firstOfMonth.date}T00:00:00Z`);
 
-			continue;
-		}
-
-		if (firstOfMonth) {
-			const date = new Date(`${firstOfMonth.date}T00:00:00Z`);
-
-			monthLabels.push({
-				x: left + index * step,
-				label: date.toLocaleString('en-GB', {
-					month: 'short',
-					timeZone: 'UTC'
-				})
-			});
-		}
+		monthLabels.push({
+			x: left + index * step,
+			label: date.toLocaleString('en-GB', {
+				month: 'short',
+				timeZone: 'UTC'
+			})
+		});
 	}
 
 	const months = monthLabels
